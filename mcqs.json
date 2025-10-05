@@ -1,0 +1,7 @@
+[
+  {
+    "question": "Python किसने बनाया?",
+    "options": ["Guido van Rossum", "Linus Torvalds", "Bill Gates", "James Gosling"],
+    "answer": "Guido van Rossum"
+  }
+]
